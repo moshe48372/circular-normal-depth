@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "An explicit normal-depth formula for circular pipes and channels, accurate to 1e-8"
+type: article
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+    affiliation: "Independent"
+doi: "10.5281/zenodo.25611987"
+url: "https://doi.org/10.5281/zenodo.25611987"
+repository-code: "https://github.com/moshe48372/circular-normal-depth"
+date-released: "2026-12-24"
+version: "1.0"
+license: "CC-BY-4.0"
+keywords:
+  - normal depth
+  - circular channel
+  - Manning equation
+  - sewer design
+  - explicit formula
+  - rational approximation
